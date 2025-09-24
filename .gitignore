@@ -1,0 +1,13 @@
+# Environment variables (contains sensitive credentials)
+.env
+
+# Log files
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# macOS system files
+.DS_Store
