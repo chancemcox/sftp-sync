@@ -1,13 +1,17 @@
-# Environment variables (contains sensitive credentials)
-.env
-
-# Log files
+# Logs directory
 logs/
-*.log
 
-# Temporary files
-*.tmp
-*.temp
+# Configuration files with credentials
+sftp-sync.conf
+.env
+.env.local
 
-# macOS system files
+# IDE and system files
 .DS_Store
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.backup
+*~
